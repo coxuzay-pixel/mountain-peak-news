@@ -1,0 +1,27 @@
+<! doctype html>
+<html>
+<head>
+<title>Mauntain peak news </title>
+<style>
+
+#textbox{
+border: 1px solid;
+border-radius: 2px;
+
+</style>
+
+</head>
+
+<body>
+<div id="textbox" >
+<h1> welcome mtbikers</h1>
+<p> On this webpage wi will talk about 
+bikes products brands and recent uci 
+worldcup wins enjoy. </p>
+<br />
+<h2> keep readih for more nesletters and updates </h2>
+<p> what is your favorite santa cruz, trek, specialized </p>
+
+</div>
+</body>
+</html>

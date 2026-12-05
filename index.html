@@ -1,0 +1,350 @@
+<!doctype html>
+<html>
+<head>
+    <title>mountain peak news</title>
+	
+	<style>
+	    body {
+		    background-color: #151515;
+			color: white;
+			font-family: arial;
+			margin: 0;
+	    }
+		
+		header {
+		    background-color: #222;
+			padding: 25px;
+			text-align: centre;
+		}
+		
+		header h1 {
+		    color: orange;
+			font-size: 36px;
+		}
+		
+		nav {
+		    background-color: #222;
+			padding: 18px;
+			text-align: centre;
+		}
+		
+	    nav a {
+	        color: white;
+		    text decoration: none;
+		    margin: 15px;
+			padding: 10px 15px;
+			font-wheight: bold;
+			transition: 0.3s;
+		}
+		
+		nav a:hover {
+		    background-color: orange;
+			color: black;
+			border-radius: 5px;
+		}
+		
+		#home {
+		    padding: 40px !important;
+			margin-left: 25px
+			margin-right: 25px;
+			max-width: 1000px;
+			box-sizing: border-box;
+		}
+		
+		.story {
+		    background-color: #252525;
+			padding: 20px;
+			margin-top: 20px;
+			border-radius :8px;
+			}
+			
+			img {
+			     max-width:100%;
+				 border-radius: 8px;
+			}
+			
+			h2 {
+			    color: orange;
+			}
+			.news-grid {
+			    display: grid;
+				grid-template-columns: repeat(4, minmax(250px, 1fr));
+				gap: 15px;
+				margin-top: 25px;
+			}
+			
+			.news-card {
+			    backgraund-color: #252525;
+				padding: 20px;
+				border-radius: 8px;
+				border: 1px solid #444;
+			}
+			
+			.news-card h3 {
+			    color: orange;
+			}
+			
+			.news-card p {
+			    color: white;
+			}
+			
+			.news-card img {
+			    width: 100%;
+				height: 180px;
+				object-fit: cover;
+				border-radius: 8px;
+			}
+			
+			.news-card {
+			    transition: transform 0.3s ease, box-shadow 0.3s ease;
+				display: block;
+				text-decoration: none;
+				color: inherit;
+			}
+			
+			.news-card:hover {
+			    transform: translateY(-8px);
+				box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+			}
+			
+			#workshop {
+			display: grid;
+			grid-template-columns: repeat(4, minmax(0, 1fr));
+			gap: 20px:
+			width: 100%;
+			}
+			
+		  /* mobile compatability */
+		  @media (max-width: 768px) {
+			
+			  .newsgrid {
+			    grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 12px;
+			}
+			
+			nav {
+			  flex-wrap: wrap;
+			  gap: 10px;
+			}
+			
+			img {
+			  max-width: 100%;
+			  height: auto;
+			}
+			
+			body {
+			  overflow-x: hidden;
+			}
+			
+		  }
+		  
+		 /*design upgrades*/
+		  
+		body {
+		     backgraund-color: #111315;
+			 color: #f5f5f5;
+			 font-family: Arial, sans-serif;
+		}
+		
+		/*navigation*/
+		nav {
+		    background-color :#202428;
+			padding: 18px;
+			border-bottom: 3px solid orange;
+		}
+		
+		nav a {
+		    color: white;
+			text-decoration: none;
+			font-wheight: bold;
+			font-size: 16px;
+			padding: 10px 15px;
+			border: 1px solid orange;
+			border-radius: 8px;
+			display: inline-block;
+			transition: 0,3s;
+		}
+		
+		nav a:hover {
+		    color: orange;
+			backgraund-color: #383838;
+		}
+		
+		/*news layout*/
+		.news-grid {
+		    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+		    gap: 20px;
+	    }
+		
+		/*news-cards*/
+		.news-card {
+		    backgraund-color: #202428;
+			border: 1px solid #383838;
+			border-radius: 12px;
+			overflow: hidden;
+			transition: 0.3s;
+		}
+		
+		.news-card:hover {
+		    transform: translateY(-6px);
+			border-color: orange;
+			box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+		}
+		
+		.news-card img {
+		    height: 200px;
+			object-fit: cover;
+		}
+		
+		/*workshop layout*/
+		#workshop {
+		    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+		}
+		
+		nav a:hover {
+		    color: #202428 !important;
+			-webkit-text-fill-color: #202428 !important;
+			backgraund-color: orange !important;
+			border: 2px solid orange;
+		}
+		
+	
+	    
+		
+			</style>
+			</head>
+			
+			<body>
+			
+			<header>
+			     <h1>Mountain Peak News</h1>
+				 <p>Your home for MTB news</p>
+				 <p>This website is still in beta glitches and bugs may exist</p>
+			</header>
+			
+			<nav>
+			    <a href="#">Home</a>
+				<a href="#news">News</a>
+				<a href="#reviews">Bike Reviews</a>
+				<a href="#trails">Trails</a>
+				<a href="#workshop">MTB workshop</a>
+			</nav>
+			
+			<div id="home">
+			
+			     <h2>Welcome to Mountain Peak News</h2>
+				 
+				 <p>Latest stories from recent mtb news</p>
+				 
+				 <div class="story">
+				    <h2>Welcome Riders</h2>
+					<p>
+					
+				    <img src="my-mainphoto.jpeg.jpeg" alt="mauntain biking">
+				</div>
+				
+				<h2>Latest MTB News</h2>
+				
+				<div class="news-grid" id="news">
+				
+				     <div class="news-card">
+					      <h3>Downhill Racing</h3>
+					      <p>Latest updates from the world of Downhill Racing.</p>
+				     </div>
+				
+				     <div class="news-card">
+				          <h3>World Cup News</h3>
+				          <p>Race results, rider news and championship updates</p>
+				     </div>
+				
+				     <div class="news-card">
+				          <h3>New Bike Releases</h3>
+					      <p>Discover the latest mtbikes and tech</p>
+				      </div>
+					  
+				</div>
+				<h2>MTB Bike Reviews</h2>
+				
+			    <div class="news-grid" id="reviews">
+				
+				    <div class="news-card">
+					    <h3>Specialized Rockhopper</h3>
+						<p>Our review of the specialized rockhopper. How does it perform on the trails?</p>
+						<p>Rating: 8/10</p>
+					</div>
+					
+					<div class="news-card">
+					    <h3>Nukeproof Reactor</h3>
+					    <p>We will test the reactor against the tougfhest of conditons.</p>
+					    <p>Rating: 9/10</p>
+					</div>
+					
+					<div class="news-card">
+					     <h3>Carera Vengance</h3>
+						 <p>How does a budget MTB survive on the trails.</p>
+						 <p>Rating: 6/10</p>
+					</div>
+					
+				</div>	
+				<h2>MTB Trail Guides</h2>
+
+                <div class="news-grid" id="trails">
+
+                    <div class="news-card">
+                        <h3>Bourne Woods</h3>
+						<img src="my-bournewoods.jpeg.jpeg" alt="bourne woods trails">
+                        <p>Trails of various dificulty. Easy access, however trails do get destroyed easily </p>
+                        <p>Overall dificulty: Blue</p>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Chicksands Bike Park</h3>
+						<img src="my-chicksands.jpeg.jpeg" alt="chicksands mtb trails">
+                     	<p>Well built trails with variying dificulty, no uplift</p>
+						<p>Overall dificulty: Red</p>
+					</div>
+					
+					<div class="news-card">
+					    <h3>Twisted Oaks</h3>
+						<img src="twistedoaks.jpeg" alt="twistedoaks trails">
+						<h6>credit for photo:Twisted Oaks Bike park and Trails facebook group</h6>
+						<p>Great dirt jumps and flow trails, plus Sam Pilgrim loves it. </p>
+						<p>Overall dificulty: Red
+					</div>
+					
+				</div>
+				<h2>MTB Workshop</h2>
+				
+				<div class="news-grid" id="Workshop">
+				    <a href="forks.html" class="news-card">
+				    <img src="my-forks.jpeg.jpeg" alt="mauntain bike forks">
+					<h3>Forks & suspension</h3>
+					<p>Explore MTB suspension, compare brands and discover upgrades</p>
+				</a>
+				
+				<div class="news-card">
+				    <img src="my-brake.jpeg.jpeg" alt="MTB brakes">
+					<h3>brakes</h3>
+					<p>Discover new brake systems and discover which performs the best</p>
+				</div>
+				
+				<div class="news-card">
+				    <img src="my-tyre.jpeg.jpeg" alt="mountain bike tyres">
+					<h3>tyres</h3>
+					<p>explore MTB tyres for DH trail and enduro</p>
+				</div>
+				
+				<div class="news-card">
+				    <img src="my-cockpit.jpeg.jpeg" alt="MTB handlebars">
+					<h3>cockpit upgrades</h3>
+					<p>Handlebars, stems and grips explore ways to upgrade the setup.</p>
+				</div>
+				
+			</div>
+				    
+		    </div>
+
+            </body>
+            </html>			
+			
+	    

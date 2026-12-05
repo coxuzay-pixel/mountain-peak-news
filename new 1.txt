@@ -1,0 +1,8 @@
+<html>
+
+<head>
+<title>MAUNTAIN PEAK NEWS</title>
+<meta charset="utf-8>
+<meta name="description" content=" mauntain bikers get ready its time to steeze out />
+<link rel="stylesheet" type="text/class" href="style.css">
+</head>
